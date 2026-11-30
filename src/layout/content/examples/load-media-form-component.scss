@@ -2,17 +2,19 @@ load-media-form {
   [part="load-bar-container"] {
     display: flex;
     align-items: center;
+
     padding: 0 var(--size-3);
-    background-color: var(--color-8);
     border-radius: var(--radius-2);
+
+    background-color: var(--color-8);
 
     input {
       width: 90%;
     }
 
     button {
-      background-color: var(--color-8);
       border: 0;
+      background-color: var(--color-8);
     }
   }
 
@@ -37,6 +39,7 @@ load-media-form {
     display: flex;
     align-items: center;
     justify-content: center;
+
     width: 100%;
     margin: var(--size-1) 0;
     padding: var(--size-4) var(--size-3);

@@ -4,11 +4,12 @@
   cursor: pointer;
 
   .vjs-icon-placeholder::before {
-    font-size: 2em;
-    font-family: 'Material Symbols Outlined', serif;
-    line-height: 1.5;
-    font-feature-settings: 'liga';
     content: 'sign_language';
+
+    font-family: 'Material Symbols Outlined', serif;
+    font-size: 2em;
+    font-feature-settings: 'liga';
+    line-height: 1.5;
   }
 
   &.pbw-sign-language-active {

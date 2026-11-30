@@ -2,12 +2,13 @@
 
 @mixin material-symbol($name, $variant: 'Outlined') {
   &::before {
-    font-weight: normal;
+    content: string.quote($name);
+
     font-family: 'Material Symbols #{string.quote($variant)}';
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+    font-weight: normal;
     font-style: normal;
     line-height: 1;
-    content: string.quote($name);
-    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
   }
 }
 
@@ -22,8 +23,10 @@ search-page {
     gap: var(--size-3);
     align-items: center;
     justify-content: center;
+
     min-height: var(--size-12);
     margin-top: var(--size-10);
+
     color: var(--gray-8);
 
     &::before {
@@ -55,9 +58,11 @@ search-page {
     width: 100%;
     height: var(--size-9);
     margin-top: var(--size-4);
-    background-color: var(--color-9);
     border: 1px solid var(--color-10);
     border-radius: var(--radius-3);
+
+    background-color: var(--color-9);
+
     animation: var(--animation-blink);
   }
 }

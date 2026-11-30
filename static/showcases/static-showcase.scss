@@ -9,9 +9,9 @@ body {
 }
 
 .video-container {
+  aspect-ratio: var(--ratio-widescreen);
   width: 100%;
   height: auto;
-  aspect-ratio: var(--ratio-widescreen);
   padding: 0;
 }
 
@@ -21,22 +21,26 @@ h2 {
 }
 
 .showcase-btn {
+  cursor: pointer;
+
   width: 100%;
   margin: var(--size-3) 0;
   padding: var(--size-4) var(--size-3);
-  color: var(--color-0);
-  font-weight: var(--font-weight-6);
-  font-size: var(--size-3);
-  text-align: center;
-  text-decoration: none;
-  background-color: var(--color-9);
   border: 0;
   border-radius: var(--radius-2);
-  cursor: pointer;
+
+  font-size: var(--size-3);
+  font-weight: var(--font-weight-6);
+  color: var(--color-0);
+  text-align: center;
+  text-decoration: none;
+
+  background-color: var(--color-9);
+
   transition: background-color 0.4s, border-color 0.4s;
 }
 
 .showcase-btn:hover {
-  background-color: var(--color-8);
   border-color: var(--color-9);
+  background-color: var(--color-8);
 }
