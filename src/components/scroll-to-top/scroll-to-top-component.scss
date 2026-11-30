@@ -1,11 +1,13 @@
 [part="scroll-to-top-button"] {
   position: fixed;
+  z-index: 1;
   right: var(--size-4);
   bottom: var(--size-4);
-  z-index: 1;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   width: var(--size-7);
   height: var(--size-7);
   padding: 0;

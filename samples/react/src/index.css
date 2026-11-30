@@ -22,9 +22,11 @@ body {
   max-width: var(--size-md);
   min-height: 100%;
   margin: 0 auto;
-  color: var(--text-color-1);
-  font-size: var(--size-5);
+
   font-family: var(--font-sans);
+  font-size: var(--size-5);
+  color: var(--text-color-1);
+
   background-color: var(--surface-color-1);
 }
 
@@ -48,18 +50,20 @@ h1 {
 header {
   display: flex;
   flex-wrap: wrap;
+  column-gap: var(--size-3);
   align-items: center;
   justify-content: center;
+
   width: 100%;
   margin: var(--size-5) 0;
-  column-gap: var(--size-3);
 }
 
 .player-container {
+  aspect-ratio: var(--ratio-widescreen);
   width: 100%;
   height: auto;
-  aspect-ratio: var(--ratio-widescreen);
   padding: 0;
+
   box-shadow: var(--shadow-3);
 }
 

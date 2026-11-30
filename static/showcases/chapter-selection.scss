@@ -7,11 +7,14 @@
 
 .chapter {
   display: inline-block;
+
   padding: var(--size-3);
+  border-radius: var(--size-2);
+
   color: var(--color-4);
   text-decoration: none;
+
   background: var(--color-10);
-  border-radius: var(--size-2);
 }
 
 .chapter-selected {
@@ -43,11 +46,13 @@
 }
 
 .chapter span {
-  justify-self: end;
   float: right;
+  justify-self: end;
+
   margin-top: var(--size-4);
   padding: var(--size-1);
-  background-color: var(--color-8);
   border-color: var(--color-9);
   border-radius: var(--radius-2);
+
+  background-color: var(--color-8);
 }

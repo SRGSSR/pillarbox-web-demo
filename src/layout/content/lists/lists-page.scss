@@ -5,9 +5,9 @@ lists-page {
 
     & button {
       padding: 0;
+      border: none;
       color: var(--color-6);
       background: transparent;
-      border: none;
 
       &:hover {
         color: inherit;
@@ -23,9 +23,11 @@ lists-page {
     width: 100%;
     height: var(--size-9);
     margin-top: var(--size-4);
-    background-color: var(--color-9);
     border: 1px solid var(--color-10);
     border-radius: var(--radius-3);
+
+    background-color: var(--color-9);
+
     animation: var(--animation-blink);
   }
 }

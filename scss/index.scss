@@ -7,13 +7,15 @@
 @use "../src/layout/content/lists/lists-page";
 @use "../src/layout/content/showcase/showcase-page";
 @use "../src/layout/content/settings/settings-page";
+
 @import "open-props/open-props.min.css";
 @import '@srgssr/pillarbox-web/dist/pillarbox.min.css';
 
 @font-face {
-  font-weight: 400;
   font-family: 'Material Symbols Outlined';
+  font-weight: 400;
   font-style: normal;
+
   src: url('/fonts/material-symbols-outlined.woff2') format('woff2');
 }
 
@@ -24,8 +26,6 @@
 }
 
 html {
-  overflow-y: scroll;
-
   --color-1: var(--gray-1);
   --color-2: var(--gray-2);
   --color-3: var(--gray-3);
@@ -38,6 +38,8 @@ html {
   --color-10: var(--gray-10);
   --color-11: var(--gray-11);
   --color-12: var(--gray-12);
+
+  overflow-y: scroll;
 
   @media (prefers-color-scheme: light) {
     --color-1: var(--gray-12);
@@ -58,11 +60,13 @@ html {
 body {
   max-width: var(--size-md);
   margin: 0 auto;
-  padding-inline: var(--size-6);
   padding-bottom: var(--size-4);
-  color: var(--color-4);
-  font-size: var(--size-5);
+  padding-inline: var(--size-6);
+
   font-family: var(--font-sans);
+  font-size: var(--size-5);
+  color: var(--color-4);
+
   background-color: var(--color-11);
 }
 
@@ -70,25 +74,29 @@ h1, h2, h3, h4, h5, h6 {
   &.sticky {
     position: sticky;
     top: 0;
+
     margin: 0;
     padding: var(--size-3) 0;
+
     background-color: var(--color-11);
   }
 }
 
 .material-symbols-outlined {
+  direction: ltr;
   display: inline-block;
-  font-weight: normal;
-  font-size: 24px;
+
   font-family: 'Material Symbols Outlined', serif;
+  font-size: 24px;
+  font-feature-settings: 'liga';
+  font-weight: normal;
   font-style: normal;
   line-height: 1;
-  direction: ltr;
-  letter-spacing: normal;
-  white-space: nowrap;
   text-transform: none;
+  letter-spacing: normal;
   overflow-wrap: normal;
-  font-feature-settings: 'liga';
+  white-space: nowrap;
+
   -webkit-font-smoothing: antialiased;
 }
 

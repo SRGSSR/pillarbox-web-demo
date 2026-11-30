@@ -1,8 +1,8 @@
 showcase-page {
   [part="anchor-title"] > *::before {
+    content: "# ";
     margin-left: -1em;
     visibility: hidden;
-    content: "# ";
   }
 
   [part="anchor-title"]:hover > *::before {
@@ -13,12 +13,16 @@ showcase-page {
     display: flex;
     align-items: center;
     justify-content: center;
+
     min-height: var(--size-9);
-    font-weight: var(--font-weight-6);
-    font-size: var(--size-3);
-    text-decoration: none;
-    background-color: var(--color-9);
     border-radius: var(--radius-2);
+
+    font-size: var(--size-3);
+    font-weight: var(--font-weight-6);
+    text-decoration: none;
+
+    background-color: var(--color-9);
+
     transition: background-color 0.4s;
 
     &:hover {
