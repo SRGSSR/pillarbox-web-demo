@@ -1,2 +1,0 @@
-import{o as e}from"./core-demo-header-component-CMDSRp_3.js";var t=e(`video-element-id`,{fill:!0,muted:!0,spatialNavigation:{enabled:!0,horizontalSeek:!0}},()=>{t.spatialNavigation.start()});t.src({src:`urn:rts:video:9883196`,type:`srgssr/urn`}),document.querySelector(`#close-btn`).addEventListener(`click`,()=>{window.close()}),window.pillarbox=e,window.player=e.getPlayer(`video-element-id`);
-//# sourceMappingURL=spatial-navigation-B-2KtGzD.js.map
