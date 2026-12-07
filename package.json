@@ -18,22 +18,22 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.0.2",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "glob": "^14.0.6",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7",
     "postcss-lit": "^1.4.1",
     "sass": "^1.108.2",
-    "stylelint": "^18.1.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-clean-order": "^10.0.0",
     "stylelint-config-standard": "^41.1.0",
     "stylelint-config-standard-scss": "^18.0.0",
     "stylelint-order": "^8.1.3",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   },
   "dependencies": {
     "@srgssr/countdown-display": "^1.0.0",
@@ -43,7 +43,7 @@
     "@srgssr/thumbnail-preview": "^1.0.3",
     "highlight.js": "^11.12.0",
     "lit": "^3.3.3",
-    "minimatch": "^11.0.9",
+    "minimatch": "^11.0.10",
     "open-props": "^1.7.23",
     "videojs-contrib-quality-menu": "^1.0.4"
   }
