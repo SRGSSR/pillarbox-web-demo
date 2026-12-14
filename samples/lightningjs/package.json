@@ -9,10 +9,10 @@
     "dev": "vite"
   },
   "devDependencies": {
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   },
   "dependencies": {
     "@srgssr/pillarbox-web": "^1.36.1",
-    "@lightningjs/blits": "^2.17.1"
+    "@lightningjs/blits": "^2.18.0"
   }
 }
